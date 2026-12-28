@@ -76,7 +76,7 @@
               "t": "investigación × abierto × comercial"
             }
           ],
-          "detalhe": "AMASS exige registro. Los términos de licencia de AMASS y LAFAN1 para un curso abierto no fueron confirmados por la investigación de la formación (19/10/2026). Por eso este curso no redistribuye ningún dato: usa el clip de prueba que el propio GMR publica en su repositorio y un clip sintético hecho por el kit."
+          "detalhe": "AMASS exige registro. La investigación de la formación no confirmó los términos de AMASS para un curso abierto, y LAFAN1 (CC BY-NC-ND 4.0, leída el 28/12/2026) no permite compartir una versión adaptada. Por eso este curso no redistribuye ningún dato: usa el clip de prueba que el propio GMR publica en su repositorio y un clip sintético hecho por el kit."
         },
         {
           "icone": "check",
@@ -111,7 +111,7 @@
           "sub": "BVH",
           "texto": [
             "Base de animación en BVH usada en muchos ejemplos de retargeting (GMR tiene una configuración lista para ella).",
-            "La misma salvedad de licencia: no confirmada por la investigación de la formación el 19/10/2026."
+            "Licencia leída el 28/12/2026: CC BY-NC-ND 4.0. Uso no comercial, con crédito a Ubisoft, sin compartir versiones adaptadas, y el clip convertido para el robot es una adaptación."
           ]
         },
         {
@@ -234,11 +234,11 @@
           "opcoes": [
             "Porque son bases antiguas que ningún proyecto de 2026 usa ya.",
             "Porque GMR no lee ninguna de ellas y solo acepta el formato FBX.",
-            "Porque los términos de licencia para un curso abierto no fueron confirmados.",
+            "Porque la licencia no está clara o no permite compartir la adaptación.",
             "Porque los archivos son demasiado grandes para que GitHub Pages los sirva."
           ],
           "certa": 2,
-          "explica": "AMASS exige registro y los términos de AMASS y LAFAN1 no fueron confirmados el 19/10/2026. Sin una licencia clara, el curso usa el clip que GMR publica y un clip sintético propio. GMR lee las dos bases.",
+          "explica": "AMASS exige registro y sus términos no se confirmaron, y LAFAN1 es CC BY-NC-ND 4.0: no permite compartir una versión adaptada. Por eso el curso usa el clip que publica GMR y un clip sintético propio. GMR lee ambas bases.",
           "ref": "diagrama"
         },
         {

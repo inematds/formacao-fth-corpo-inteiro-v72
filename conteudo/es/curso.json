@@ -182,6 +182,7 @@
     "conf_sem_duracao": "Plano {i}: falta la duración en segundos (p. ej.: 4 s).",
     "conf_duracao": "Los planos suman {s} s; el pedido es de {x} a {y} s.",
     "conf_termo": "Falta mencionar {g}.",
+    "conf_proibe": "{g}: cambia \"{c}\" por algo que se pueda comprobar.",
     "conf_mais": "… y {n} más.",
     "conf_rot": "Pega aquí tu archivo (o carga el .txt):",
     "conf_conferir": "Revisar",

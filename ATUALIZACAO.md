@@ -60,5 +60,5 @@ Legenda da coluna "curso diz agora": **fato** (fonte primária), **relatado** (f
 ## O que ficou de fora por falta de fonte
 - Velocidades, poses e botões do controle RC do G1 (HG1 tier2.1) e os "gaits de firmware" (HG1 tier3.1).
 - Velocidade máxima por junta do G1: a pesquisa não traz; o teto de velocidade da checagem de segurança (aula 8) é **regra do laboratório do aluno**, dito assim.
-- Termos de licença de AMASS/LAFAN1 (os do BONES-SEED foram lidos em 28/12/2026); horas de GPU do SONIC; latência ponta a ponta medida de qualquer sistema de teleop.
+- Termos de licença do AMASS (os do BONES-SEED e do LAFAN1, CC BY-NC-ND 4.0, foram lidos em 28/12/2026); horas de GPU do SONIC; latência ponta a ponta medida de qualquer sistema de teleop.
 - Comparação MPC × RL independente em 2026.

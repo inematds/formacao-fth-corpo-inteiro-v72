@@ -182,6 +182,7 @@
     "conf_sem_duracao": "Plan {i}: the duration in seconds is missing (e.g., 4 s).",
     "conf_duracao": "The plans add up to {s} s; the request is {x} to {y} s.",
     "conf_termo": "You need to mention {g}.",
+    "conf_proibe": "{g}: replace \"{c}\" with something you can check.",
     "conf_mais": "… and {n} more.",
     "conf_rot": "Paste your file here (or load the .txt):",
     "conf_conferir": "Check",
