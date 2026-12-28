@@ -21,7 +21,7 @@ Legenda da coluna "curso diz agora": **fato** (fonte primária), **relatado** (f
 | — (HG1/FTH não tinham) | — | **GMR** (ICRA 2026): retargeting em tempo real na CPU, entradas SMPL-X, BVH (LAFAN1, Nokov, Xsens desde 21/01/2026), FBX, PICO; 17 humanoides. **fato**. No commit `bb1bbe4` (02/04/2026) o `setup.py` lista `proxqp`, `smplx` e `redis`, mas o retargeting de BVH só precisa de `mink` + `daqp` (o código usa `daqp` por padrão): o curso instala com `--no-deps` e fixa as versões | https://github.com/YanjieZe/GMR · arXiv 2510.02252 · REPO `bb1bbe4` |
 | — | — | **AMASS** exige cadastro; termos de licença de **AMASS e LAFAN1** para curso aberto **não confirmados** (19/10/2026) → o curso **não redistribui nenhum dado**: usa o clipe de teste que o próprio GMR distribui (`assets/xsens_bvh_test/…boxing…bvh`, baixado pelo aluno do repositório do GMR, licença MIT do repositório) e um BVH sintético gerado pelo kit | PE §3.3 · REPO GMR `bb1bbe4` |
 | — | — | Limites de junta dependem do arquivo: o modelo do GMR (`g1_mocap_29dof.xml`) tem limites **mais apertados** que o G1 do Menagerie em 15 das 29 juntas (mesma ordem de juntas). O retargeting respeita os do GMR, logo cabe nos do Menagerie | MEDIDO (comparação de `jnt_range`, 19/10/2026) |
-| — | — | BONES-SEED (142 mil+ movimentos, ~288 h, com trajetórias do G1 em MuJoCo, 16/03/2026): citado **só como relatado no README**, licença não conferida, não usado | REPO GR00T-WholeBodyControl `45c03fa` |
+| — | — | BONES-SEED (142 mil+ movimentos, ~288 h, com trajetórias do G1 em MuJoCo, 16/03/2026): citado como relatado no README; **licença lida em 28/12/2026** (https://bones.studio/info/seed-license): acadêmico sem fins lucrativos ou empresa com receita bruta abaixo de US$ 1 milhão/ano, com crédito, sem redistribuir; dados não usados no curso | REPO GR00T-WholeBodyControl `45c03fa` |
 
 ## Rastreio de movimento (aula 4)
 
@@ -60,5 +60,5 @@ Legenda da coluna "curso diz agora": **fato** (fonte primária), **relatado** (f
 ## O que ficou de fora por falta de fonte
 - Velocidades, poses e botões do controle RC do G1 (HG1 tier2.1) e os "gaits de firmware" (HG1 tier3.1).
 - Velocidade máxima por junta do G1: a pesquisa não traz; o teto de velocidade da checagem de segurança (aula 8) é **regra do laboratório do aluno**, dito assim.
-- Termos de licença de AMASS/LAFAN1 e de BONES-SEED; horas de GPU do SONIC; latência ponta a ponta medida de qualquer sistema de teleop.
+- Termos de licença de AMASS/LAFAN1 (os do BONES-SEED foram lidos em 28/12/2026); horas de GPU do SONIC; latência ponta a ponta medida de qualquer sistema de teleop.
 - Comparação MPC × RL independente em 2026.

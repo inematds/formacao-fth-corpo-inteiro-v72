@@ -122,8 +122,8 @@
             "O bvh_minimo.py do kit escreve um BVH do zero: esqueleto de 5 juntas e um aceno. Não é um humano de verdade, mas mostra o formato e a licença é sua."
           ],
           "exemplo": {
-            "rot": "Relatado",
-            "texto": "O README do GR00T-WholeBodyControl cita a base BONES-SEED (16/03/2026, mais de 142 mil movimentos, cerca de 288 h, com trajetórias do G1 em MuJoCo). A licença não foi conferida: leia antes de usar."
+            "rot": "Licença lida em 28/12/2026",
+            "texto": "Segundo o README do GR00T-WholeBodyControl, a base BONES-SEED traz mais de 142 mil movimentos (cerca de 288 h), com trajetórias do G1 em MuJoCo. A <a href=\"https://bones.studio/info/seed-license\">licença</a> aceita instituição acadêmica sem fins lucrativos (só pesquisa não comercial) e empresa com receita bruta anual abaixo de US$ 1 milhão; pessoa física não aparece. Treinar uma política de rastreio pode, com crédito à Bones Studio. Republicar os dados ou treinar um gerador de movimento, não."
           }
         }
       ]
